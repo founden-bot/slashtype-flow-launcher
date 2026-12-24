@@ -1,0 +1,12 @@
+{
+  "ID": "8c3e7b41-4d29-4a8e-9b1f-6e2a5c8d3f10",
+  "ActionKeyword": "st",
+  "Name": "Slashtype",
+  "Description": "Search and expand /keyword text snippets from Flow Launcher with optional cross-device cloud sync",
+  "Author": "Slashtype",
+  "Version": "1.0.0",
+  "Language": "python",
+  "Website": "https://slashtype.co/flow-launcher",
+  "IcoPath": "Images\\app.png",
+  "ExecuteFileName": "main.py"
+}
