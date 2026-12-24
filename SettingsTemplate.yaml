@@ -1,0 +1,13 @@
+body:
+  - type: passwordBox
+    attributes:
+      name: api_key
+      label: Slashtype App Key (optional)
+      defaultValue: ""
+      description: Leave blank to use up to 20 offline snippets locally. Create a scoped read-and-add key at https://slashtype.co/app/keys?app=flowlauncher to sync your Slashtype library.
+  - type: input
+    attributes:
+      name: api_base
+      label: API Base URL
+      defaultValue: https://slashtype.co
+      description: Default is https://slashtype.co
